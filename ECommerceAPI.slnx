@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Application/Application.csproj" Id="a30d42bf-5f78-4fb4-8e05-b18268595d3c" />
   <Project Path="Domain/Domain.csproj" Id="0993ba3a-c505-4908-8f4c-4e720270e92c" />
   <Project Path="ECommerceAPI/ECommerceAPI.csproj" />
   <Project Path="Infrastructure/Infrastructure.csproj" Id="abbe1679-ca33-414a-afab-b33d04ccb26e" />

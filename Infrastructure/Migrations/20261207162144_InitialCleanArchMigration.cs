@@ -3,10 +3,10 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace ECommerceAPI.Migrations;
+namespace Infrastructure.Migrations;
 
 /// <inheritdoc />
-public partial class _20261123205855_InitialCreate : Migration
+public partial class _20261207162144_InitialCleanArchMigration : Migration
 {
     /// <inheritdoc />
     protected override void Up(MigrationBuilder migrationBuilder)

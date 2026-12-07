@@ -1,10 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-
 using Domain.DTOs.CartItem;
 
-namespace Domain.Interfaces
+namespace Application.ServiceInterfaces
 {
     public interface ICartItemService
     {

@@ -1,4 +1,6 @@
-﻿using Domain.DTOs;
+﻿using Application.DTOs;
+using Application.ServiceInterfaces;
+using Domain.DTOs;
 using Domain.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 

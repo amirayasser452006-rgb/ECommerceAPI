@@ -1,12 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-
+using Application.ServiceInterfaces;
 using Domain.DTOs.CartItem;
 using Domain.Entities;
 using Domain.Interfaces;
 
-namespace Infrastructure.Services
+namespace Application.Services
 {
     public class CartItemService : ICartItemService
     {

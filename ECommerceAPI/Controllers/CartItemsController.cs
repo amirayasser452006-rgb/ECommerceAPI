@@ -1,9 +1,10 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
-using Domain.DTOs.CartItem;
+using Application.DTOs.CartItem;
 using Domain.Interfaces;
-using Microsoft.AspNetCore.Mvc;
+using Application.ServiceInterfaces;
+using Domain.DTOs.CartItem;
 
 namespace ECommerceAPI.Controllers
 {

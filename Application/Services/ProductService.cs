@@ -1,11 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using Application.ServiceInterfaces;
 using Domain.DTOs;
 using Domain.Entities;
 using Domain.Interfaces;
 
-namespace Infrastructure.Services
+namespace Application.Services
 {
     public class ProductService : IProductService
     {

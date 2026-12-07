@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Domain.DTOs.Cart
+namespace Application.DTOs.Cart
 {
     public class CartDto
     {

@@ -1,8 +1,8 @@
 using Domain.Interfaces;
-using Domain.ServiceInterfaces;
-using ECommerceAPI.Data;
+using Application.ServiceInterfaces;
+using Infrastructure.Data;
 using Infrastructure.Repositories;
-using Infrastructure.Services;
+using Application.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
