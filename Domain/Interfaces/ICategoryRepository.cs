@@ -13,5 +13,7 @@ namespace Domain.Interfaces
         void Update(Category category);
         void Delete(Category category);
         Task SaveChangesAsync();
+        Task UpdateAsync(Category category);
+        Task DeleteAsync(Category category);
     }
 }

@@ -50,7 +50,8 @@ namespace Application.Services
             {
                 Name = dto.Name,
                 Price = dto.Price,
-                Stock = dto.Stock
+                Stock = dto.Stock,
+                CategoryId = dto.CategoryId
             };
 
             await _productRepository.AddAsync(product);

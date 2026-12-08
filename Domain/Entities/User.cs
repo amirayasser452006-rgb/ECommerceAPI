@@ -15,5 +15,6 @@ namespace Domain.Entities
         public string Password { get; set; } = string.Empty;
 
         public Cart Cart { get; set; } = null!;
+        public string? FullName { get; set; }
     }
 }

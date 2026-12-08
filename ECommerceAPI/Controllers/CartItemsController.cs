@@ -1,10 +1,8 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-
-using Application.DTOs.CartItem;
-using Domain.Interfaces;
+using Application.DTOs.Cart;
 using Application.ServiceInterfaces;
-using Domain.DTOs.CartItem;
+using Domain.Interfaces;
 
 namespace ECommerceAPI.Controllers
 {
@@ -35,14 +33,14 @@ namespace ECommerceAPI.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> Create([FromBody] CreateUpdateCartItemDto dto)
+        public async Task<IActionResult> Create([FromBody] CreatCartItem dto)
         {
             var created = await _cartItemService.CreateAsync(dto);
             return CreatedAtAction(nameof(GetById), new { id = created.Id }, created);
         }
 
         [HttpPut("{id}")]
-        public async Task<IActionResult> Update(int id, [FromBody] CreateUpdateCartItemDto dto)
+        public async Task<IActionResult> Update(int id, [FromBody] CreatCartItem dto)
         {
             var updated = await _cartItemService.UpdateAsync(id, dto);
             if (!updated) return NotFound();

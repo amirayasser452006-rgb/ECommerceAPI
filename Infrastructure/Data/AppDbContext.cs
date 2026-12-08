@@ -50,6 +50,10 @@ namespace Infrastructure.Data
                 .HasMany(p => p.CartItems)
                 .WithOne(ci => ci.Product)
                 .HasForeignKey(ci => ci.ProductId);
+            modelBuilder.Entity<Category>().HasData(
+new Category { Id = 1, Name = "Electronics" }
+);
+
         }
     }
 }

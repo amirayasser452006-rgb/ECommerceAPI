@@ -9,3 +9,6 @@ GET {{ECommerceAPI_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+GET {{ECommerceAPI_HostAddress}}/api/Products
+Accept: application/json
+

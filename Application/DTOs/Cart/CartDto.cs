@@ -8,5 +8,6 @@ namespace Application.DTOs.Cart
     {
         public int Id { get; set; }
         public int UserId { get; set; }
+        public IReadOnlyList<CartItemDto> Items { get; set; } = Array.Empty<CartItemDto>();
     }
 }

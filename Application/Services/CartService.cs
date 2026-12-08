@@ -1,6 +1,7 @@
 ﻿using Application.DTOs.Cart;
 using Application.DTOs.CartItem;
 using Application.ServiceInterfaces;
+using Domain.Entities;
 using Domain.Interfaces;
 
 namespace Application.Services;
@@ -14,14 +15,30 @@ public class CartService : ICartService
         _cartRepository = cartRepository;
     }
 
-    public Task<CartDto> CreateAsync(CreateUpdateCartDto dto)
+    public async Task<CartDto> CreateAsync(CreateUpdateCartDto dto)
     {
-        throw new NotImplementedException();
+        var cart = new Cart
+        {
+            UserId = dto.UserId,
+            CreatedAt = DateTime.Now
+        };
+
+        var created = await _cartRepository.AddAsync(cart);
+
+        return new CartDto
+        {
+            Id = created.Id,
+            UserId = created.UserId
+        };
     }
 
-    public Task<bool> DeleteAsync(int id)
+    public async Task<bool> DeleteAsync(int id)
     {
-        throw new NotImplementedException();
+        var cart = await _cartRepository.GetByIdAsync(id);
+        if (cart == null) return false;
+
+        await _cartRepository.DeleteAsync(id);
+        return true;
     }
 
     public async Task<IEnumerable<CartDto>> GetAllAsync()
@@ -46,23 +63,15 @@ public class CartService : ICartService
         };
     }
 
-    public Task<bool> UpdateAsync(int id, CreateUpdateCartDto dto)
+    public async Task<bool> UpdateAsync(int id, CreateUpdateCartDto dto)
     {
-        throw new NotImplementedException();
-    }
+        var cart = await _cartRepository.GetByIdAsync(id);
+        if (cart == null) return false;
 
-    Task<CartDto> ICartService.CreateAsync(CreateUpdateCartDto dto)
-    {
-        throw new NotImplementedException();
-    }
+        cart.UserId = dto.UserId;
 
-    Task<IEnumerable<CartDto>> ICartService.GetAllAsync()
-    {
-        throw new NotImplementedException();
-    }
-
-    Task<CartDto?> ICartService.GetByIdAsync(int id)
-    {
-        throw new NotImplementedException();
+        await _cartRepository.UpdateAsync(cart);
+        return true;
     }
 }
+

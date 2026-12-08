@@ -46,5 +46,15 @@ namespace Infrastructure.Repositories
         {
             await _context.SaveChangesAsync();
         }
+
+        public Task UpdateAsync(Category category)
+        {
+            throw new NotImplementedException();
+        }
+
+        public Task DeleteAsync(Category category)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

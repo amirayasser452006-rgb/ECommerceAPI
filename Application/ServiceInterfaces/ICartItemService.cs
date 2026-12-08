@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-using Domain.DTOs.CartItem;
+using Application.DTOs.Cart;
 
 namespace Application.ServiceInterfaces
 {
@@ -9,8 +9,8 @@ namespace Application.ServiceInterfaces
     {
         Task<IEnumerable<CartItemDto>> GetAllAsync();
         Task<CartItemDto?> GetByIdAsync(int id);
-        Task<CartItemDto> CreateAsync(CreateUpdateCartItemDto dto);
-        Task<bool> UpdateAsync(int id, CreateUpdateCartItemDto dto);
+        Task<CartItemDto> CreateAsync(CreatCartItem dto);
+        Task<bool> UpdateAsync(int id, CreatCartItem dto);
         Task<bool> DeleteAsync(int id);
     }
 }
